@@ -1,0 +1,15 @@
+{
+  "version": "1.9.1",
+  "date": "2026-12-22",
+  "notes": [
+    "Mise à jour automatique : MEY-ONE vous prévient quand une nouvelle version sort",
+    "Menu du compte : « Rechercher les mises à jour »"
+  ],
+  "windows": {
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.1-setup.exe",
+    "sha256": "4bb9a3dc9380b7f01b3a19f53b7df9b0b2b0f9ed3625a097d0185d7587739d7f"
+  },
+  "android": {
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.1-android.apk"
+  }
+}
