@@ -5,6 +5,7 @@ Page officielle : https://www.meyaura.com/meyone/telecharger.html
 
 | Version | Windows (installateur) | Windows (portable) | Android |
 |---|---|---|---|
+| 1.9.2 (22/12/2026) | MEY-ONE-1.9.2-setup.exe | MEY-ONE-1.9.2-windows.zip | MEY-ONE-1.9.2-android.apk |
 | 1.9.1 (22/12/2026) | MEY-ONE-1.9.1-setup.exe | MEY-ONE-1.9.1-windows.zip | MEY-ONE-1.9.1-android.apk |
 | 1.9.0 (19/12/2026) | MEY-ONE-1.9.0-setup.exe | MEY-ONE-1.9.0-windows.zip | MEY-ONE-1.9.0-android.apk |
 
