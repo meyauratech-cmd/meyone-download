@@ -1,17 +1,16 @@
 {
-  "version": "1.9.4",
+  "version": "1.9.5",
   "date": "2026-12-23",
   "notes": [
-    "WhatsApp : bouton « Connecter WhatsApp » pour brancher votre numéro",
-    "WhatsApp : modèles de messages approuvés (création et envoi)",
-    "WhatsApp : écrire en premier à un client avec « Nouvelle conversation »",
+    "Le logiciel s'ouvre maintenant en plein écran",
+    "WhatsApp : connexion d'un numéro plus fiable",
     "Corrections et améliorations"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.4-setup.exe",
-    "sha256": "fc9e6c1f7d7f5deee0370f156de1f749165a75607d91f74fdbb63c51a31f1072"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.5-setup.exe",
+    "sha256": "43d3ce05a1e3607841f27e7e172aa4feaa1e892c278372c83d97d2bf53b74bf5"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.4-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.5-android.apk"
   }
 }
