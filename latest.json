@@ -1,16 +1,17 @@
 {
-  "version": "1.9.2",
-  "date": "2026-12-22",
+  "version": "1.9.3",
+  "date": "2026-12-23",
   "notes": [
-    "TikTok : contrôle de la durée maximale des vidéos",
-    "TikTok : liens vers les règles de TikTok avant de publier",
+    "WhatsApp : recevez les messages de vos clients dans MEY-CRM",
+    "WhatsApp : répondez à vos clients directement depuis MEY-ONE",
+    "Le vrai numéro de version s'affiche dans le menu",
     "Corrections et améliorations"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.2-setup.exe",
-    "sha256": "fbe5ae5a9dcdd6adc76dbffe8fc7935a2d2e8609b58744bf5080c83503847dda"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.3-setup.exe",
+    "sha256": "6e9871fd05770469dbc03aec950bbbc20f8d9019ee119b22684356b4247b5cfc"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.2-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.3-android.apk"
   }
 }
