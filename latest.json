@@ -1,16 +1,18 @@
 {
-  "version": "1.9.5",
-  "date": "2026-12-23",
+  "version": "1.9.6",
+  "date": "2026-12-25",
   "notes": [
-    "Le logiciel s'ouvre maintenant en plein écran",
-    "WhatsApp : connexion d'un numéro plus fiable",
-    "Corrections et améliorations"
+    "Projets : espace projet complet avec onglet Finances (acomptes, devis, factures, dépenses, marge)",
+    "Ventes rangées dans les tâches, bouton « Lancer le projet » quand une vente est gagnée",
+    "Charge de l'équipe : qui est disponible ou surchargé",
+    "WhatsApp : connexion de votre numéro réparée, changement de compte comme sur WhatsApp",
+    "Fiche client : prochaine action, tâches par vente, projets du client"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.5-setup.exe",
-    "sha256": "43d3ce05a1e3607841f27e7e172aa4feaa1e892c278372c83d97d2bf53b74bf5"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.6-setup.exe",
+    "sha256": "bd52532601d948540be1c744eb344fda8fb962b85c4f06c761c88bd1bc09e49c"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.5-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.6-android.apk"
   }
 }
