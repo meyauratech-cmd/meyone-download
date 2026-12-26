@@ -1,18 +1,18 @@
 {
-  "version": "1.9.7",
+  "version": "1.9.8",
   "date": "2026-12-26",
   "notes": [
-    "MEY-AI crée vos tâches et vos plannings : il propose, vous validez dans le chat",
-    "Résumé du matin : retards, tâches du jour, à venir et jalons, pour un client ou un projet",
-    "Fiche client : comptes de réseaux sociaux liés au client",
-    "Fiche client : coffre-fort des accès, chiffré et réservé aux administrateurs",
-    "Nouveau sélecteur d'espace de travail et survol des boutons corrigé"
+    "Fiches client et prospect ouvertes directement dans la page, avec onglets",
+    "Bio et Mémoire pour chaque client et prospect : présentation, besoins, notes, fichiers",
+    "Chaque information est Interne ou Confidentiel ; MEY-AI lit l'interne, jamais le confidentiel",
+    "MEY-AI connaît vos clients et prospects avant d'analyser, d'écrire ou de planifier",
+    "Page Automatisations réorganisée"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.7-setup.exe",
-    "sha256": "ca0a6c1d4cb6fb74315516cec4b5bbdb1a12ffaed1a1745e3e603b0f15cd95dd"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.8-setup.exe",
+    "sha256": "f66768363edade1aedb9539bd80721d3ff9ce1e7c919cd0fa69e38a112fca9d3"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.7-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.8-android.apk"
   }
 }
