@@ -1,18 +1,17 @@
 {
-  "version": "1.9.13",
+  "version": "1.9.14",
   "date": "2026-12-26",
   "notes": [
-    "Nouvelles offres : Gratuit, Starter, Pro et Entreprise sur mesure",
-    "Crédits MEY-AI : compteur en haut de l'écran, prix de chaque action, recharges",
-    "Page « Abonnement & crédits » dans Entreprise : votre offre, votre consommation section par section, vos demandes",
-    "Message clair quand une limite de l'offre est atteinte, avec accès direct aux offres",
-    "Vos espaces actuels reçoivent 1 mois de Pro offert"
+    "Factures et devis : 6 designs au choix dans Entreprise › Paramètres de facturation",
+    "MEY STUDIO : « Recréer une affiche » à partir d'une image, gratuitement avec ChatGPT ou Claude",
+    "MEY STUDIO : modes de fusion, dégradés circulaires, formes libres, flou et texte ajusté à la largeur",
+    "Nouveaux modèles professionnels dans le catalogue, y compris importés depuis Photoshop"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.13-setup.exe",
-    "sha256": "29c57d76884c21156ece91499cc4421b411dce436feb6bf0c8dcde4e0467ccba"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.14-setup.exe",
+    "sha256": "6a705b887210f06269c82a8d823962dc087ec53255d4b446b1706d4a0c424e25"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.13-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.14-android.apk"
   }
 }
