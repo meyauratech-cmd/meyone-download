@@ -1,17 +1,16 @@
 {
-  "version": "1.9.9",
+  "version": "1.9.10",
   "date": "2026-12-26",
   "notes": [
-    "Recherche approfondie d'entreprise depuis le chat MEY-AI, avec ajout en prospect ou client",
-    "Agent Chercheur de prospects : nouveaux prospects analysés chaque matin",
-    "MEY-AI ouvre les liens que vous lui donnez (site, page Facebook…)",
-    "MEY-AI propose de compléter la Bio et la Mémoire d'un client ou d'un prospect, après votre validation"
+    "Chat MEY-AI : les anciennes conversations s'affichent dans le bon ordre (du plus ancien au plus récent)",
+    "MEY-AI relit l'historique d'une conversation dans le bon ordre",
+    "Ordre corrigé de plusieurs listes : pays et sources MEY-ANALYSTE, modèles WhatsApp, dossiers de notes, comptes MEY-SOCIAL, automatisations"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.9-setup.exe",
-    "sha256": "7b568c36d9fc92c25a20eebe9d751c589bf148b30974f5069209ab0971a14954"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.10-setup.exe",
+    "sha256": "c0b4eddefc88bc6bf0242f6b95842481acd02b69e67a3b420ce3bf71f9a4188e"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.9-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.10-android.apk"
   }
 }
