@@ -1,16 +1,17 @@
 {
-  "version": "1.9.10",
+  "version": "1.9.11",
   "date": "2026-12-26",
   "notes": [
-    "Chat MEY-AI : les anciennes conversations s'affichent dans le bon ordre (du plus ancien au plus récent)",
-    "MEY-AI relit l'historique d'une conversation dans le bon ordre",
-    "Ordre corrigé de plusieurs listes : pays et sources MEY-ANALYSTE, modèles WhatsApp, dossiers de notes, comptes MEY-SOCIAL, automatisations"
+    "Nouveau : « Mes boîtes mail » dans MEY-CRM › Messagerie — branchez Gmail, Yahoo ou votre adresse professionnelle",
+    "Lisez, répondez, transférez et écrivez vos e-mails avec pièces jointes, sans quitter MEY-ONE",
+    "Les e-mails de vos clients et prospects sont repérés automatiquement",
+    "Gratuit et sûr : le mot de passe reste dans le coffre sécurisé de votre appareil"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.10-setup.exe",
-    "sha256": "c0b4eddefc88bc6bf0242f6b95842481acd02b69e67a3b420ce3bf71f9a4188e"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.11-setup.exe",
+    "sha256": "eb07d192cfe782ebefaed2fb91ef10c70b13910c2731b81f39e3549a5abb9f01"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.10-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.11-android.apk"
   }
 }
