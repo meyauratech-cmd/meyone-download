@@ -1,18 +1,18 @@
 {
-  "version": "1.9.12",
+  "version": "1.9.13",
   "date": "2026-12-26",
   "notes": [
-    "MEY-AI vous propose des réponses dans WhatsApp et les e-mails : relisez, modifiez, envoyez",
-    "Résumé d'une conversation ou d'un e-mail en un clic",
-    "Émojis dans toutes les zones de saisie",
-    "WhatsApp : voir les photos et autocollants reçus, envoyer des images et des documents",
-    "Aperçu des images reçues en pièce jointe dans les e-mails"
+    "Nouvelles offres : Gratuit, Starter, Pro et Entreprise sur mesure",
+    "Crédits MEY-AI : compteur en haut de l'écran, prix de chaque action, recharges",
+    "Page « Abonnement & crédits » dans Entreprise : votre offre, votre consommation section par section, vos demandes",
+    "Message clair quand une limite de l'offre est atteinte, avec accès direct aux offres",
+    "Vos espaces actuels reçoivent 1 mois de Pro offert"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.12-setup.exe",
-    "sha256": "949df822fca66a250e6c4caa57a785a8dfd143ed42e050395264df36a3c61148"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.13-setup.exe",
+    "sha256": "29c57d76884c21156ece91499cc4421b411dce436feb6bf0c8dcde4e0467ccba"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.12-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.13-android.apk"
   }
 }
