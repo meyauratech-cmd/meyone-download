@@ -1,17 +1,18 @@
 {
-  "version": "1.9.15",
-  "date": "2026-12-27",
+  "version": "1.9.16",
+  "date": "2026-12-30",
   "notes": [
-    "MEY STUDIO : nouvel espace Vidéo, avec un vrai studio de montage (timeline, aperçu en direct, export MP4)",
-    "Montage : vitesse, fondus, 8 transitions, cadrage, filtres, zoom lent et réglages de couleur",
-    "Sous-titres automatiques gratuits sur l'ordinateur, musiques et bruitages libres de droits",
-    "Agent MEY-AI : décrivez votre vidéo, il propose le montage complet avec vos médias"
+    "Android : désinstallez une fois l'ancienne MEY-ONE avant d'installer celle-ci (vos données restent en ligne, il suffit de vous reconnecter)",
+    "Factures : numéros toujours uniques, facture émise verrouillée, annulation par un avoir (PDF)",
+    "Carte « Bien démarrer » pour prendre l'appli en main en quelques étapes",
+    "Conditions d'utilisation, confidentialité et suppression du compte dans le menu",
+    "Application Android plus légère (environ 2 fois moins lourde à télécharger)"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.15-setup.exe",
-    "sha256": "a24462cab0a784875e1e090c4104fdfd1a0da307d45c0bd86d1177fc03daffbb"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.16-setup.exe",
+    "sha256": "efdfa035d28e13f27a7c268cee7bc962561ef27d653d3f8c037a110a271c48bb"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.15-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.16-android.apk"
   }
 }
