@@ -1,18 +1,18 @@
 {
-  "version": "1.9.16",
+  "version": "1.9.17",
   "date": "2026-12-30",
   "notes": [
-    "Android : désinstallez une fois l'ancienne MEY-ONE avant d'installer celle-ci (vos données restent en ligne, il suffit de vous reconnecter)",
-    "Factures : numéros toujours uniques, facture émise verrouillée, annulation par un avoir (PDF)",
-    "Carte « Bien démarrer » pour prendre l'appli en main en quelques étapes",
-    "Conditions d'utilisation, confidentialité et suppression du compte dans le menu",
-    "Application Android plus légère (environ 2 fois moins lourde à télécharger)"
+    "Nouvelle page Outils à l'accueil : notes, calculatrice (TVA, marge, remise), scanner de documents, coffre-fort, devises, QR code, mots de passe, minuteur",
+    "Scanner : carte d'identité, passeport, document, ticket… en PDF ; sur PC, scannez avec votre téléphone grâce à un QR code",
+    "Les notes sont maintenant propres à chaque espace de travail",
+    "Nouveaux écrans de connexion et d'inscription",
+    "Correction : la page WhatsApp s'affiche de nouveau"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.16-setup.exe",
-    "sha256": "efdfa035d28e13f27a7c268cee7bc962561ef27d653d3f8c037a110a271c48bb"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.17-setup.exe",
+    "sha256": "ea870a0dd1a9f2898815befbb3f38a461f80426ddd5cfa79bb7900f3bf755c1f"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.16-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.17-android.apk"
   }
 }
