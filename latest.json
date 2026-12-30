@@ -1,18 +1,17 @@
 {
-  "version": "1.9.19",
+  "version": "1.9.20",
   "date": "2026-12-30",
   "notes": [
-    "Modèles WhatsApp avec boutons : lien vers votre site, appel, réponses rapides",
-    "Liens personnalisés pour chaque client (n° de commande, de facture…)",
-    "Photo, vidéo ou PDF en en-tête des modèles, titre et pied de page",
-    "Modèles classés par catégorie, avec filtres et recherche",
-    "MEY-AI répond mieux aux grandes demandes et ne s'arrête plus après une proposition"
+    "MEY-AI : bouton Télécharger sous chaque réponse, en Word ou ses tableaux en Excel",
+    "MEY-AI plus fiable : il ne prétend plus avoir créé des fichiers, et lit les sites cités",
+    "Plus de réponse vide de MEY-AI : un message clair s'affiche si besoin",
+    "Le bouton flottant ne cache plus le bouton d'envoi de la messagerie"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.19-setup.exe",
-    "sha256": "cea5ece00e8349658901777668001c59d549ee1b90e7b6a8492bdc3df1326d22"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.20-setup.exe",
+    "sha256": "88ddd55c3c11d46964940f867f183f0b8f1bebff1728679573dfc83887d5fd95"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.19-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.20-android.apk"
   }
 }
