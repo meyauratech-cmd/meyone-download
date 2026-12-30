@@ -1,18 +1,18 @@
 {
-  "version": "1.9.22",
-  "date": "2026-12-30",
+  "version": "1.9.23",
+  "date": "2026-12-31",
   "notes": [
-    "MEY-STUDIO Tableurs : classeurs type Excel avec formules en français, tri, somme automatique et onglets",
-    "11 modèles de tableurs (facture, budget, stock, salaires…) et 11 designs de tableau, import et export Excel",
-    "Documents : 8 designs complets, couleur ou image de fond, cadres décoratifs, police des titres",
-    "Tableaux de documents entièrement personnalisables (13 designs prêts, couleurs, bordures, ligne de total)",
-    "Vraies pages à l'écran avec en-tête et pied répétés, règles et marges ; images depuis l'ordinateur"
+    "Nouvelle rubrique Présentations : 12 designs × 8 contenus prêts (entreprise, pitch, rapport, proposition…)",
+    "Présentation préparée par MEY-AI : plan, diapos et notes de l'orateur dans le design choisi",
+    "Diaporama plein écran avec vue présentateur (diapo suivante, notes, chronomètre) et transitions",
+    "Export PowerPoint (.pptx) modifiable : textes, formes, images et notes",
+    "Documents : l'éditeur montre exactement le PDF (vraies polices, mêmes espacements, page de garde modifiable)"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.22-setup.exe",
-    "sha256": "0672ac8e6c8d130853256acd5f2e5d7c8626d58b2b2f088aba0497afd0fd9f0a"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.23-setup.exe",
+    "sha256": "4eea4d10e8b2f5cf3ed876a5d6d80641b0e838c26f88e2d6a9d7ca787cbc19bf"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.22-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.23-android.apk"
   }
 }
