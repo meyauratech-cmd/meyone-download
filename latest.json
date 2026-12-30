@@ -1,18 +1,18 @@
 {
-  "version": "1.9.21",
+  "version": "1.9.22",
   "date": "2026-12-30",
   "notes": [
-    "MEY-STUDIO Documents : éditeur pro avec gras, couleurs, tailles, alignement et surlignage",
-    "Mise en page : format, marges, police, en-tête et pied de page avec logo et numéros",
-    "Filigrane (CONFIDENTIEL, BROUILLON ou image), page de garde et sommaire automatique",
-    "Aperçu avant impression et export en vrai Word (.docx)",
-    "9 nouveaux modèles : contrat, lettre, rapport, cahier des charges, CV, attestation…"
+    "MEY-STUDIO Tableurs : classeurs type Excel avec formules en français, tri, somme automatique et onglets",
+    "11 modèles de tableurs (facture, budget, stock, salaires…) et 11 designs de tableau, import et export Excel",
+    "Documents : 8 designs complets, couleur ou image de fond, cadres décoratifs, police des titres",
+    "Tableaux de documents entièrement personnalisables (13 designs prêts, couleurs, bordures, ligne de total)",
+    "Vraies pages à l'écran avec en-tête et pied répétés, règles et marges ; images depuis l'ordinateur"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.21-setup.exe",
-    "sha256": "0bcf41e38ce4df53a225d7518ac84199f668c75f8b28e21cac9432f8ee2e3922"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.22-setup.exe",
+    "sha256": "0672ac8e6c8d130853256acd5f2e5d7c8626d58b2b2f088aba0497afd0fd9f0a"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.21-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.22-android.apk"
   }
 }
