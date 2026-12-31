@@ -1,18 +1,18 @@
 {
-  "version": "1.9.24",
+  "version": "1.9.25",
   "date": "2026-12-31",
   "notes": [
-    "Documents : l'éditeur s'ouvre en pleine page, comme un vrai traitement de texte",
-    "6 styles de page de garde (Bande, Centré, Couleur pleine, Photo, Deux colonnes, Épuré), liés aux designs",
-    "Photo de couverture au choix depuis la médiathèque ou l'ordinateur",
-    "Logo, titre et bas de la page de garde déplaçables à la souris, alignement gauche ou centré",
-    "L'écran et le PDF restent identiques après chaque modification"
+    "Documents : éléments libres à placer où vous voulez (zone de texte, image, rectangle, cercle, trait)",
+    "Déplacez-les et redimensionnez-les à la souris, d'une page à l'autre, jusque sur la page de garde",
+    "Couleurs, bordure, coins arrondis, transparence, devant/derrière, dupliquer",
+    "Au clavier : flèches pour ajuster, Suppr pour effacer",
+    "Le PDF reprend exactement la mise en page de l'écran"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.24-setup.exe",
-    "sha256": "3cddb587b83e339049dc599326b3de284577e37853491bf5da7da1826871d142"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.25-setup.exe",
+    "sha256": "a03a4e5ce68a3d3712528e0cd660534a67bd8b71eeb639703c0da191fe5af04e"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.24-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.25-android.apk"
   }
 }
