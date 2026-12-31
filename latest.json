@@ -1,18 +1,18 @@
 {
-  "version": "1.9.23",
+  "version": "1.9.24",
   "date": "2026-12-31",
   "notes": [
-    "Nouvelle rubrique Présentations : 12 designs × 8 contenus prêts (entreprise, pitch, rapport, proposition…)",
-    "Présentation préparée par MEY-AI : plan, diapos et notes de l'orateur dans le design choisi",
-    "Diaporama plein écran avec vue présentateur (diapo suivante, notes, chronomètre) et transitions",
-    "Export PowerPoint (.pptx) modifiable : textes, formes, images et notes",
-    "Documents : l'éditeur montre exactement le PDF (vraies polices, mêmes espacements, page de garde modifiable)"
+    "Documents : l'éditeur s'ouvre en pleine page, comme un vrai traitement de texte",
+    "6 styles de page de garde (Bande, Centré, Couleur pleine, Photo, Deux colonnes, Épuré), liés aux designs",
+    "Photo de couverture au choix depuis la médiathèque ou l'ordinateur",
+    "Logo, titre et bas de la page de garde déplaçables à la souris, alignement gauche ou centré",
+    "L'écran et le PDF restent identiques après chaque modification"
   ],
   "windows": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.23-setup.exe",
-    "sha256": "4eea4d10e8b2f5cf3ed876a5d6d80641b0e838c26f88e2d6a9d7ca787cbc19bf"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.24-setup.exe",
+    "sha256": "3cddb587b83e339049dc599326b3de284577e37853491bf5da7da1826871d142"
   },
   "android": {
-    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.23-android.apk"
+    "url": "https://github.com/meyauratech-cmd/meyone-download/raw/main/MEY-ONE-1.9.24-android.apk"
   }
 }
